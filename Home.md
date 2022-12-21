@@ -25,4 +25,14 @@ pour réaliser ce projet, voici les teams :
 
 <p align="right"><a href="#top">Revenir en haut</a></p>
 
-## Admin
+## Admin&GIT
+
+Les référents des chefs de GIT de chaque Teams:
+
+- PWA [Raphael LEMAYEUR](https://github.com/raphael-lemeyeur)
+- FrameWork MVC [Wassim](https://github.com/On1zuma)
+- API [Manaud CALIXTE](https://github.com/CalixteManaud)
+- DevOpsServer [Clément SAMAAR](https://github.com/ClementSamaar)
+- DevOpsClient [Alec HIGGINS](https://github.com/AlecHggs)
+- Ergonomie [Anthony DECROIX](https://github.com/Quezaquo)
+
