@@ -3,10 +3,22 @@
 * [Teams][teams]
 * [Branch_Main][branch_main]
 * [Branch_Dev][branch_dev]
+* [Branch_API][branch_api]
+* [Branch_PWA][branch_pwa]
+* [Branch_ERGO][branch_ergo]
+* [Branch_SERV][branch_serv]
+* [Branch_USER][branch_user]
+* [Branch_MVC][branch_mvc]
 * [Kanban][kanban]
 
 [home]: https://github.com/Tesla-App-Project/Tesla-App-Project-Repo
 [teams]: https://github.com/orgs/Tesla-App-Project/teams
 [branch_main]: https://github.com/Tesla-App-Project/Tesla-App-Project-Repo/tree/main
 [branch_dev]: https://github.com/Tesla-App-Project/Tesla-App-Project-Repo/tree/develop
+[branch_api]: https://github.com/Tesla-App-Project/Tesla-App-Project-Repo/tree/feature/API
+[branch_pwa]: https://github.com/Tesla-App-Project/Tesla-App-Project-Repo/tree/feature/PWA
+[branch_ergo]: https://github.com/Tesla-App-Project/Tesla-App-Project-Repo/tree/feature/Ergonomics
+[branch_serv]: https://github.com/Tesla-App-Project/Tesla-App-Project-Repo/tree/feature/DevOpsServer
+[branch_user]: https://github.com/Tesla-App-Project/Tesla-App-Project-Repo/tree/feature/DevOpsClient
+[branch_mvc]: https://github.com/Tesla-App-Project/Tesla-App-Project-Repo/tree/feature/Framework
 [kanban]: https://github.com/orgs/Tesla-App-Project/projects/2
