@@ -3,7 +3,7 @@
 <div align="center">
  <h1>Tesla-App-Project-Repo wiki!</h1>
 <br />
- <img src="https://wallpaperaccess.com/full/1921102.jpg" alt="tesla">
+ <img src="https://media.tenor.com/c_rxQhbNITcAAAAd/tesla-roadster-tesla.gif" alt="tesla">
 </div>
 
 # À propos de ce projet
