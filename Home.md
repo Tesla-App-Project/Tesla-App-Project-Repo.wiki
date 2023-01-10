@@ -8,7 +8,7 @@
 
 # À propos de ce projet
 
-Il s'agit d'un projet 2022/2023, est l'intitulé de l'ensemble des travaux de l'app Tesla.
+Il s'agit d'un projet 2022/2023, ce projet à rendre le plus de confort possible pour un utilisateur Tesla. Cela s'accompagne avec le même système de l'appli sur les os, en y ramenant de la nouveauté (nouveau design), des astuces développés… Ce projet à but non lucratif s'accompagne avec des alternants en Big Data et e-commerce en France, Aix-En-Provence. 
 
 <p align="right"><a href="#top">Revenir en haut</a></p>
 
@@ -18,7 +18,7 @@ Pour mener à bien à ce projet, nous avons implémenter Gitflow une alternatif 
 Au lieu d'une seule branche _main_, ce workflow utilise deux branches pour sauvegrader l'historique du projet. La branche _main_ stoke l'historique officiel des versions, et la branche _develop_ sert de branche d'intégration pour les fonctionnalités. Il peut également être utile d'attribuer à touts les commits de la branche _main_ un numéro de version (#0161).
 
 <div align="center">
-<img src="http://blog.engineering.publicissapient.fr/wp-content/uploads/2018/03/Image.png" alt="gitflow" width="750" height="600">
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20220214111206/gitFlow.jpg" alt="gitflow">
 </div>
 
 <p align="right"><a href="#top">Revenir en haut</a></p>
@@ -27,7 +27,7 @@ Au lieu d'une seule branche _main_, ce workflow utilise deux branches pour sauve
 
 pour réaliser ce projet, voici les teams : 
 
-- [API](https://github.com/orgs/Tesla-App-Project/teams/api)
+- [API](https://github.com/orgs/Tesla-App-Project/teams/api) (Chef : [Wassim](https://github.com/On1zuma))
 - [DevOpsClient](https://github.com/orgs/Tesla-App-Project/teams/devops-client)
 - [DevOpsServer](https://github.com/orgs/Tesla-App-Project/teams/devops-server)
 - [Ergonomics](https://github.com/orgs/Tesla-App-Project/teams/ergonomics)
