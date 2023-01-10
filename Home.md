@@ -15,7 +15,7 @@ Il s'agit d'un projet 2022/2023, ce projet à rendre le plus de confort possible
 # GitFlow
 
 Pour mener à bien à ce projet, nous avons implémenter Gitflow une alternatif de Git qui utilise des branches de fonctionnalité et plusieurs primaires.
-Au lieu d'une seule branche _main_, ce workflow utilise deux branches pour sauvegrader l'historique du projet. La branche _main_ stoke l'historique officiel des versions, et la branche _develop_ sert de branche d'intégration pour les fonctionnalités. Il peut également être utile d'attribuer à touts les commits de la branche _main_ un numéro de version (#0161).
+Au lieu d'une seule branche _main_, ce workflow utilise deux branches pour sauvegrader l'historique du projet.<br> La branche _main_ stoke l'historique officiel des versions, et la branche _develop_ sert de branche d'intégration pour les fonctionnalités. Il peut également être utile d'attribuer à touts les commits de la branche _main_ un numéro de version (#0161).
 
 <div align="center">
 <img src="https://media.geeksforgeeks.org/wp-content/uploads/20220214111206/gitFlow.jpg" alt="gitflow">
