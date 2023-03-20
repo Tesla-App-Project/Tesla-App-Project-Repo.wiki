@@ -1,4 +1,4 @@
-# PWA TESLA APP 
+# PWA
 
 ## C'est quoi une PWA ?
 
