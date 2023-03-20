@@ -14,7 +14,7 @@ Il y a plusieurs raisons pour lesquelles vous pourriez vouloir transformer votre
 
 Les PWA peuvent offrir une expérience utilisateur améliorée, une accessibilité multiplateforme, une accessibilité hors ligne et une réduction des coûts de développement pour notre projet.
 
-## Les fichiers 
+## Notre contribution dans le projet 
 - **manifest.json** : Décrit les caractéristiques de la PWA
 - **script/sw_loader.js** : Enregistre le service worker au chargement de la page. Il vérifie aussi l'accès au réseau.
 - **script/notification.js** : Permet l'envoi de notifications après demande d'autorisation.
