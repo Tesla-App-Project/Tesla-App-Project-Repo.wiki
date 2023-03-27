@@ -90,3 +90,5 @@ En ce qui concerne la modification de la convention de nommage des routes, on pe
 Par exemple, on peut utiliser la convention de nommage NomDuController@nomDeLaMethode pour définir les routes. Ensuite, on peut utiliser FastRoute pour associer chaque URL à une méthode de contrôleur spécifique.
 
 En résumé, la mise à jour de l'autoload et de la structure MVC peut être réalisée en utilisant Composer pour générer l'autoload et en utilisant une bibliothèque comme FastRoute pour gérer les routes de l'application. En modifiant la convention de nommage des routes, on peut rendre le code de l'application plus lisible et plus facile à maintenir.
+
+**README : https://github.com/Tesla-App-Project/Tesla-App-Project-Repo/blob/develop/README.md**
