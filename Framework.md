@@ -1,4 +1,4 @@
-** ## Configuration de l'environnement de développement:**
+## Configuration de l'environnement de développement:
 
 ### - Installation de Composer
 
@@ -16,7 +16,7 @@ Le fichier .env est un fichier de configuration qui contient des variables d'env
 
 La bibliothèque PHP Dotenv simplifie la gestion du fichier .env en fournissant une interface simple pour charger les variables d'environnement dans notre application web. Pour l'utiliser, nous avons ajouté la dépendance "vlucas/phpdotenv" à notre fichier composer.json et exécuté la commande "composer install".
 
-**## Configuration de la base de données**
+## Configuration de la base de données
 
 ### - Configuration des migrations
 
@@ -32,7 +32,7 @@ Les requêtes dynamiques vers la base de données sont une étape essentielle da
 
 Dans notre application web Tesla MVC, nous avons utilisé des requêtes dynamiques pour effectuer des opérations CRUD sur notre base de données MySQL. Nous avons utilisé l'extension PHP PDO (PHP Data Objects) pour communiquer avec notre base de données.
 
-**## Configuration de la sécurité :**
+## Configuration de la sécurité :
 
 ### - Mise en place de reCaptcha
 
@@ -57,7 +57,7 @@ Nous avons également mis en place une vérification côté serveur des formulai
 
 En somme, la sécurisation des formulaires est un processus complexe qui implique de multiples étapes et méthodes de vérification pour garantir la sécurité de notre application web. En mettant en place ces mesures de sécurité, nous avons pu nous assurer que les données entrées par l'utilisateur sont valides et ne peuvent pas être utilisées pour exploiter des vulnérabilités.
 
-**## Configuration de l'interface utilisateur :**
+## Configuration de l'interface utilisateur :
 
 ### - Configuration d'URL personnalisées (Htaccess)
 
@@ -77,7 +77,7 @@ Lorsqu'un utilisateur se connecte, un identifiant de session unique est génér�
 
 La déconnexion de l'utilisateur est également prise en compte pour assurer la sécurité et la protection des données personnelles des utilisateurs. Lorsqu'un utilisateur se déconnecte, l'identifiant de session est détruit et le cookie correspondant est supprimé du navigateur de l'utilisateur.
 
-**## Configuration de l'architecture :**
+## Configuration de l'architecture :
 
 ### - Mise à jour de l'autoload et de la structure MVC (modification de la convention de nommage des routes)
 
