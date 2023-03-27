@@ -1,4 +1,4 @@
-**## Configuration de l'environnement de développement:**
+** ## Configuration de l'environnement de développement:**
 
 ### - Installation de Composer
 
