@@ -1,5 +1,3 @@
-# Framework
-
 ## Configuration de l'environnement de développement:
 
     Installation de Composer
