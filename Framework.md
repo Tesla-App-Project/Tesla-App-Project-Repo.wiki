@@ -1,6 +1,13 @@
 ## Configuration de l'environnement de développement:
 
 - Installation de Composer
+
+Dans notre application web Tesla MVC, nous avons commencé par installer Composer. Composer est un outil de gestion des dépendances pour PHP, qui permet de gérer facilement les bibliothèques et les packages utilisés dans notre projet.
+
+L'installation de Composer a été nécessaire car notre application web utilise plusieurs bibliothèques tierces telles que le Env, qui doivent être installées et gérées de manière centralisée. Avec Composer, nous pouvons facilement ajouter ces dépendances à notre projet, les mettre à jour et les gérer de manière cohérente.
+
+Nous avons donc installé Composer en suivant les instructions fournies sur le site officiel de Composer. Une fois installé, nous avons pu utiliser la commande "composer install" pour installer toutes les dépendances nécessaires pour notre projet. Avec Composer, nous avons pu garantir que notre application web Tesla MVC était bien organisée, facilement maintenable et fiable.
+
 - Configuration du fichier .env
 
 ## Configuration de la base de données
