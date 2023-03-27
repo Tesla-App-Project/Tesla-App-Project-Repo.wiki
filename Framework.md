@@ -1,12 +1,31 @@
-1. Mise en place de composer
-2. Mise en place d'un .env
-3. Mise en place des migrations
-4. Mise en place d'un reCaptcha
-5. Mise en place de requête dynamique vers la base (CRUD)
-6. Mise en place d'url customisée (Htacces)
-7. Redirect 404... / page d'erreur personnalisée
-8. Mise en place de session pour les utilisateurs (avec Login / Logout)
-9. Mise à jour de l'auto load et structuration de l'MVC (modification de la convention de nommage des routes)
-10. Flash message
-11. CSRF TOKEN
-12. Sécurisation des formulaires / vérifier conformité adresse email / requêtes SQL (préparation...)
+Voici une liste fusionnée des titres :
+
+- Configuration de l'environnement de développement:
+
+    Installation de Composer
+    Configuration du fichier .env
+
+- Configuration de la base de données :
+
+- Configuration des migrations
+    Requêtes dynamiques vers la base de données (CRUD)
+
+- Configuration de la sécurité :
+
+    Mise en place de reCaptcha
+    Implémentation de jetons CSRF
+    Sécurisation des formulaires et validation de l'entrée utilisateur (adresse e-mail et requêtes SQL)
+
+- Configuration de l'interface utilisateur :
+
+    Configuration d'URL personnalisées (Htaccess)
+    Implémentation de messages flash
+    Gestion de session utilisateur (avec connexion/déconnexion)
+
+- Configuration des erreurs :
+
+    Redirection de l'erreur 404... / page d'erreur personnalisée
+
+- Configuration de l'architecture :
+
+    Mise à jour de l'autoload et de la structure MVC (modification de la convention de nommage des routes)
