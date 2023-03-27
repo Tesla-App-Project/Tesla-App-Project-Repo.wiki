@@ -10,6 +10,12 @@ Nous avons donc installé Composer en suivant les instructions fournies sur le s
 
 - Configuration du fichier .env
 
+La configuration du fichier .env est une étape importante dans le développement d'une application web sécurisée. Dans notre application Tesla MVC, nous avons utilisé la bibliothèque PHP Dotenv (vlucas/phpdotenv) pour gérer les variables d'environnement.
+
+Le fichier .env est un fichier de configuration qui contient des variables d'environnement telles que des clés d'API, des noms d'utilisateur et des mots de passe. En utilisant un fichier .env, nous pouvons stocker ces informations sensibles en dehors du code source de notre application web et les rendre accessibles via des variables d'environnement.
+
+La bibliothèque PHP Dotenv simplifie la gestion du fichier .env en fournissant une interface simple pour charger les variables d'environnement dans notre application web. Pour l'utiliser, nous avons ajouté la dépendance "vlucas/phpdotenv" à notre fichier composer.json et exécuté la commande "composer install".
+
 ## Configuration de la base de données
 
 - Configuration des migrations
