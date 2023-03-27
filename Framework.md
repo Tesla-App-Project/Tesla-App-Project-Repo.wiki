@@ -1,6 +1,6 @@
 ## Configuration de l'environnement de développement:
 
-- Installation de Composer
+### - Installation de Composer
 
 Dans notre application web Tesla MVC, nous avons commencé par installer Composer. Composer est un outil de gestion des dépendances pour PHP, qui permet de gérer facilement les bibliothèques et les packages utilisés dans notre projet.
 
@@ -8,7 +8,7 @@ L'installation de Composer a été nécessaire car notre application web utilise
 
 Nous avons donc installé Composer en suivant les instructions fournies sur le site officiel de Composer. Une fois installé, nous avons pu utiliser la commande "composer install" pour installer toutes les dépendances nécessaires pour notre projet. Avec Composer, nous avons pu garantir que notre application web Tesla MVC était bien organisée, facilement maintenable et fiable.
 
-- Configuration du fichier .env
+### - Configuration du fichier .env
 
 La configuration du fichier .env est une étape importante dans le développement d'une application web sécurisée. Dans notre application Tesla MVC, nous avons utilisé la bibliothèque PHP Dotenv (vlucas/phpdotenv) pour gérer les variables d'environnement.
 
@@ -18,7 +18,7 @@ La bibliothèque PHP Dotenv simplifie la gestion du fichier .env en fournissant 
 
 ## Configuration de la base de données
 
-- Configuration des migrations
+### - Configuration des migrations
 
 La configuration des migrations est une étape importante dans le développement d'une application web qui utilise une base de données. Dans notre application Tesla MVC, nous avons utilisé les migrations pour gérer la structure de notre base de données et effectuer des mises à jour en toute sécurité.
 
@@ -26,7 +26,7 @@ Pour configurer les migrations, nous avons utilisé un fichier DbMigration.php s
 
 Nous avons également ajouté la dépendance "illuminate/database" à notre fichier composer.json pour utiliser l'ORM (Object-Relational Mapping) Eloquent, qui simplifie la gestion de la base de données dans notre application web.
 
-- Requêtes dynamiques vers la base de données (CRUD)
+### - Requêtes dynamiques vers la base de données (CRUD)
 
 Les requêtes dynamiques vers la base de données sont une étape essentielle dans le développement d'une application web. Elles permettent d'effectuer les opérations CRUD (Create, Read, Update, Delete) sur la base de données de manière dynamique, en fonction des données fournies par l'utilisateur.
 
@@ -34,11 +34,11 @@ Dans notre application web Tesla MVC, nous avons utilisé des requêtes dynamiqu
 
 ## Configuration de la sécurité :
 
-- Mise en place de reCaptcha
+### - Mise en place de reCaptcha
 
 La mise en place de reCaptcha est une mesure de sécurité importante pour toute application web. Cela permet de prévenir les bots et les attaques par force brute en vérifiant que l'utilisateur est humain. Dans notre application web Tesla MVC, nous avons intégré le service reCaptcha de Google.
 
-- Implémentation de jetons CSRF
+### - Implémentation de jetons CSRF
 
 L'implémentation de jetons CSRF (Cross-Site Request Forgery) est une mesure de sécurité importante pour toute application web qui permet d'éviter les attaques de type CSRF. Cette attaque consiste à faire exécuter à l'utilisateur une action non désirée sur un site web auquel il est authentifié, en exploitant la confiance qu'a le site dans les requêtes émises par l'utilisateur.
 
@@ -59,15 +59,15 @@ En somme, la sécurisation des formulaires est un processus complexe qui impliqu
 
 ## Configuration de l'interface utilisateur :
 
-- Configuration d'URL personnalisées (Htaccess)
+### - Configuration d'URL personnalisées (Htaccess)
 
 La configuration d'URL personnalisées (Htaccess) permet de rediriger toutes les requêtes qui ne correspondent ni à un fichier ni à un répertoire vers le fichier index.php sous le nom d'URL spécifié. Elle repose sur l'utilisation de mod_rewrite, un module du serveur Apache qui permet de modifier dynamiquement les URL. Cette configuration est utile pour rendre les URL de votre application web plus conviviales et plus faciles à comprendre pour les utilisateurs.
 
-- Implémentation de messages flash
+### - Implémentation de messages flash
 
 L'implémentation de messages flash est une fonctionnalité qui permet d'afficher des messages temporaires à l'utilisateur pour lui donner des informations sur le statut d'une action, comme la réussite ou l'échec d'une opération. Cette fonctionnalité est généralement utilisée pour informer l'utilisateur d'une action réussie ou pour afficher une erreur lorsque quelque chose ne fonctionne pas comme prévu. Les messages flash sont généralement stockés en session et sont affichés sur la page suivante.
 
-- Gestion de session utilisateur (avec connexion/déconnexion)
+### - Gestion de session utilisateur (avec connexion/déconnexion)
 
 L'implémentation de la gestion de session utilisateur permet de garantir l'authentification de l'utilisateur sur le site web, ainsi que sa capacité à interagir avec les fonctionnalités réservées aux membres connectés.
 
@@ -79,7 +79,7 @@ La déconnexion de l'utilisateur est également prise en compte pour assurer la 
 
 ## Configuration de l'architecture :
 
-- Mise à jour de l'autoload et de la structure MVC (modification de la convention de nommage des routes)
+### - Mise à jour de l'autoload et de la structure MVC (modification de la convention de nommage des routes)
 
 La mise à jour de l'autoload et de la structure MVC peut être réalisée en utilisant Composer. Tout d'abord, on peut créer un fichier composer.json à la racine du projet avec les dépendances requises, telles que les contrôleurs, les modèles et les vues.
 
