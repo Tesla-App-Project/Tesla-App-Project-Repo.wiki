@@ -27,11 +27,11 @@ Au lieu d'une seule branche _main_, ce workflow utilise deux branches pour sauve
 
 pour réaliser ce projet, voici les teams : 
 
-- [API](https://github.com/orgs/Tesla-App-Project/teams/api) (Chef : [Nathan](https://github.com/NotDemin) et [Alexandre](https://github.com/alexandre-arniaud))
+- [API](https://github.com/orgs/Tesla-App-Project/teams/api) (Responsable : [Nathan](https://github.com/NotDemin) et [Alexandre](https://github.com/alexandre-arniaud))
 - [DevOpsClient](https://github.com/orgs/Tesla-App-Project/teams/devops-client)
-- [DevOpsServer](https://github.com/orgs/Tesla-App-Project/teams/devops-server) (Chef : [Clément SAMAAR](https://github.com/ClementSamaar))
+- [DevOpsServer](https://github.com/orgs/Tesla-App-Project/teams/devops-server) (Responsable : [Clément SAMAAR](https://github.com/ClementSamaar))
 - [Ergonomics](https://github.com/orgs/Tesla-App-Project/teams/ergonomics)
-- [FrameWork MVC](https://github.com/orgs/Tesla-App-Project/teams/framework-mvc-php) (Chef : [Wassim](https://github.com/On1zuma))
+- [FrameWork MVC](https://github.com/orgs/Tesla-App-Project/teams/framework-mvc-php) (Responsable : [Wassim](https://github.com/On1zuma))
 - [PWA](https://github.com/orgs/Tesla-App-Project/teams/pwa)
 
 <p align="right"><a href="#top">Revenir en haut</a></p>
