@@ -8,14 +8,13 @@
 
 # À propos de ce projet
 
-Il s'agit d'un projet 2022/2023, ce projet à rendre le plus de confort possible pour un utilisateur Tesla. Cela s'accompagne avec le même système de l'appli sur les os, en y ramenant de la nouveauté (nouveau design), des astuces développés… Ce projet à but non lucratif s'accompagne avec des alternants en Big Data et e-commerce en France, Aix-En-Provence. 
+Ce projet 2022/2023 vise à offrir le plus grand confort possible à un utilisateur Tesla. Il inclut un système d'application similaire à ceux disponibles sur les systèmes d'exploitation, mais avec un nouveau design et des astuces développées. Ce projet à but non lucratif est mené par des alternants en Big Data et e-commerce basés en France, à Aix-En-Provence.
 
 <p align="right"><a href="#top">Revenir en haut</a></p>
 
 # GitFlow
 
-Pour mener à bien à ce projet, nous avons implémenter Gitflow une alternatif de Git qui utilise des branches de fonctionnalité et plusieurs primaires.
-Au lieu d'une seule branche _main_, ce workflow utilise deux branches pour sauvegrader l'historique du projet.<br> La branche _main_ stoke l'historique officiel des versions, et la branche _develop_ sert de branche d'intégration pour les fonctionnalités. Il peut également être utile d'attribuer à touts les commits de la branche _main_ un numéro de version (#0161).
+Pour mener à bien ce projet, nous avons mis en place **GitFlow**, une alternative à Git qui utilise des branches de fonctionnalités et plusieurs branches principales. Au lieu d'une seule branche _main_, ce workflow utilise deux branches pour stocker l'historique du projet. La branche main stocke l'historique officiel des versions, tandis que la branche _develop_ sert de branche d'intégration pour les fonctionnalités. Il peut également être utile d'attribuer un numéro de version (#0161) à tous les commits de la branche _main_.
 
 <div align="center">
 <img src="https://media.geeksforgeeks.org/wp-content/uploads/20220214111206/gitFlow.jpg" alt="gitflow">
