@@ -27,7 +27,7 @@ Pour mener à bien ce projet, nous avons mis en place **GitFlow**, une alternati
 pour réaliser ce projet, voici les teams : 
 
 - [API](https://github.com/orgs/Tesla-App-Project/teams/api) (Responsable : [Nathan](https://github.com/NotDemin) et [Alexandre](https://github.com/alexandre-arniaud))
-- [DevOpsClient](https://github.com/orgs/Tesla-App-Project/teams/devops-client)
+- [DevOpsClient](https://github.com/orgs/Tesla-App-Project/teams/devops-client) (Responsable : [Alec HIGGINS](https://github.com/AlecHggs))
 - [DevOpsServer](https://github.com/orgs/Tesla-App-Project/teams/devops-server) (Responsable : [Clément SAMAAR](https://github.com/ClementSamaar))
 - [Ergonomics](https://github.com/orgs/Tesla-App-Project/teams/ergonomics) (Responsable : [Lucas Rey](https://github.com/Rukaasa))
 - [FrameWork MVC](https://github.com/orgs/Tesla-App-Project/teams/framework-mvc-php) (Responsable : [Wassim](https://github.com/On1zuma))
