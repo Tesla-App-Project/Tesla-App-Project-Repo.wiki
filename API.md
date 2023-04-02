@@ -12,7 +12,7 @@ Pour pouvoir accéder à l'API, il est nécessaire de disposer d'un token d'auth
 
 Une fois que l'on dispose du token d'authentification, il est possible d'utiliser l'API pour réaliser différentes opérations sur son véhicule Tesla, comme récupérer l'état de la batterie, l'emplacement du véhicule, ou encore envoyer des commandes pour verrouiller ou déverrouiller les portes, ou démarrer ou arrêter le moteur.
 
-# Code
+# 👨‍💻 Code
 
 L'une des fonctions importantes pour nous est le `makeApiRequest` : 
 
@@ -79,7 +79,7 @@ Enfin, la fonction ferme la connexion cURL et renvoie le résultat de la requêt
 
 L'API Tesla permet d'interagir avec les véhicules et les produits Tesla via des requêtes HTTP. Les routes GET/POST de l'API sont les suivantes: 
 
-## GET 
+## 🎯 GET 
 
 ### GET Vehicles
 
@@ -106,7 +106,7 @@ Cette route permet de récupérer les données du véhicule spécifié par l'ID 
 ```
 
 
-## POST
+## 🥏 POST
 
 ### POST Wake Up
 
@@ -131,6 +131,12 @@ Cette route permet de contrôler les vitres du véhicule spécifié par l'ID dan
 Il est important de noter que ces routes ne sont qu'un échantillon des fonctionnalités de l'API Tesla. Pour plus d'informations sur les routes disponibles, il est recommandé de consulter la documentation officielle de l'API Tesla.
 
 # 🤝 Teams
+
+La collaboration en équipe est essentielle pour le développement d'un projet. Dans notre cas, nous travaillons avec une équipe de 8 personnes, chacune ayant des compétences différentes mais complémentaires pour le développement de l'API.
+
+Lors de la création de nouvelles fonctionnalités, nous utilisons des méthodes agiles pour une meilleure gestion du projet. Les méthodes agiles permettent une collaboration et une communication continue entre les membres de l'équipe, tout en garantissant une livraison rapide de fonctionnalités utilisables.
+
+Une fois que nous avons terminé le développement d'une nouvelle fonctionnalité, nous poussons notre code dans la branche _develop_ du référentiel Git. Cela nous permet de partager notre travail avec le reste de l'équipe et de s'assurer que notre code est bien intégré et fonctionne correctement avec le reste du projet.
 
 
 
