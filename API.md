@@ -130,6 +130,11 @@ Cette route permet de contrôler les vitres du véhicule spécifié par l'ID dan
 
 Il est important de noter que ces routes ne sont qu'un échantillon des fonctionnalités de l'API Tesla. Pour plus d'informations sur les routes disponibles, il est recommandé de consulter la documentation officielle de l'API Tesla.
 
+# 🔒 Sécurité
+
+Nous avons surveillé en temps réel les appels à l'API, pour être prévenus de toute activité suspecte et de vérifier le bon fonctionnement de l'application.
+Des tests de sécurité réguliers ont aussi été effectués afin de détecter les vulnérabilités de l'application web, pour cela, nous nous sommes servis d'outils tels qu'OWASP ZAP pour tester l'application.
+
 # 🤝 Teams
 
 La collaboration en équipe est essentielle pour le développement d'un projet. Dans notre cas, nous travaillons avec une équipe de 8 personnes, chacune ayant des compétences différentes mais complémentaires pour le développement de l'API.
