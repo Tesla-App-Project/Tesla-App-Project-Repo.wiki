@@ -10,6 +10,64 @@ Pour pouvoir accéder à l'API, il est nécessaire de disposer d'un token d'auth
 
 # 🏎️ Véhicules
 
-Une fois que l'on dispose du token d'authentification, il est possible d'utiliser l'API pour réaliser différentes opérations sur son véhicule Tesla, comme récupérer l'état de la batterie, l'emplacement du véhicule, ou encore envoyer des commandes pour verrouiller ou déverrouiller les portes, ou démarrer ou arrêter le moteur. 
+Une fois que l'on dispose du token d'authentification, il est possible d'utiliser l'API pour réaliser différentes opérations sur son véhicule Tesla, comme récupérer l'état de la batterie, l'emplacement du véhicule, ou encore envoyer des commandes pour verrouiller ou déverrouiller les portes, ou démarrer ou arrêter le moteur.
+
+# 📌 Routes
+
+L'API Tesla permet d'interagir avec les véhicules et les produits Tesla via des requêtes HTTP. Les routes GET/POST de l'API sont les suivantes: 
+
+## GET 
+
+### GET Vehicles
+
+Cette route permet de récupérer une liste de tous les véhicules associés à un compte Tesla. Elle renvoie une réponse JSON contenant des informations sur chaque véhicule, telles que son ID, son état de charge et son emplacement.
+
+```php
+    public function getVehicleData(): array {
+        return $this->makeAPIRequest($this->idCar, "", "GET", array());
+    }
+```
+
+### GET Products
+
+Cette route permet de récupérer une liste de tous les produits Tesla associés à un compte. Elle renvoie une réponse JSON contenant des informations sur chaque produit, telles que son nom et sa description.
+
+### GET Vehicle Data
+
+Cette route permet de récupérer les données du véhicule spécifié par l'ID dans l'URL. Elle renvoie une réponse JSON contenant des informations sur l'état actuel du véhicule, telles que son niveau de charge, son état de verrouillage et son emplacement.
+
+```php
+    public function getAllData(): array {
+        return $this->makeAPIRequest($this->idCar, "vehicle_data", "GET", array());
+    }
+```
+
+
+## POST
+
+### POST Wake Up
+
+Cette route permet de réveiller le véhicule spécifié par l'ID dans l'URL. Cela est nécessaire avant d'envoyer des commandes au véhicule. Elle renvoie une réponse JSON indiquant si le réveil a été réussi ou non.
+
+### POST Door Unlock
+
+Cette route permet de déverrouiller les portes du véhicule spécifié par l'ID dans l'URL. Elle renvoie une réponse JSON indiquant si la commande a été réussie ou non.
+
+```php
+    public function postDoorUnlock(): array {
+        $result = $this->makeAPIRequest($this->idCar, "command/door_unlock" , "POST", array());
+        return array("result" => $result["response"]["result"],"reason" => $result["response"]["reason"]);
+
+    }
+```
+
+### POST Window Control
+
+Cette route permet de contrôler les vitres du véhicule spécifié par l'ID dans l'URL. Elle peut être utilisée pour ouvrir ou fermer les vitres du véhicule. Elle renvoie une réponse JSON indiquant si la commande a été réussie ou non.
+
+Il est important de noter que ces routes ne sont qu'un échantillon des fonctionnalités de l'API Tesla. Pour plus d'informations sur les routes disponibles, il est recommandé de consulter la documentation officielle de l'API Tesla.
+
+
+
 
 
