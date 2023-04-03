@@ -22,3 +22,8 @@ Ce fichier va alors récupérer la ou les valeurs dont il a besoin, et ensuite i
 Les fonctions permettant de déclencher les actions sont dans des fichiers nommés "NomdeLaPage_fonctions.js" (ex: pour index.php / index_fonctions.js)
 
 **Ce model de fonctionnement a été pensé pour être générique est fonctionner avec toutes les pages.**
+
+
+## Equipe
+
+Pseudo github : Slynax - Prénom nom :  Rémy Louron
