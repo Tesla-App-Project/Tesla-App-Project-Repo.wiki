@@ -143,6 +143,15 @@ Lors de la création de nouvelles fonctionnalités, nous utilisons des méthodes
 
 Une fois que nous avons terminé le développement d'une nouvelle fonctionnalité, nous poussons notre code dans la branche _develop_ du référentiel Git. Cela nous permet de partager notre travail avec le reste de l'équipe et de s'assurer que notre code est bien intégré et fonctionne correctement avec le reste du projet.
 
+- [Alexandre Arniaud](https://github.com/alexandre-arniaud)
+- [Nathan Borel](https://github.com/NotDemin)
+- [Manaud Calixte](https://github.com/CalixteManaud)
+- [Tania Dias](https://github.com/tania2b)
+- [Nolan El Assi](https://github.com/nolan450)
+- [Théo Facciotti](https://github.com/Theo-FACCIOTTI)
+- [Eliot Zouania](https://github.com/0Zou0)
+- [Quentin Meyer](https://github.com/meyerquentin)
+
 
 
 
