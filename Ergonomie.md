@@ -19,6 +19,26 @@ Les éléments présents reprennent donc en majeure partie ceux existant sur l'a
 
 Des animations et autres touches personnelles ont été ajouté pour rendre l'expérience utilisateur plus enrichissante et agréable sur l'application.
 
+## Sémantique HTML
+
+L'utilisation de la bonne sémantique HTML est un aspect important de l'ergonomie d'un site web. La sémantique HTML consiste à utiliser des balises HTML de manière appropriée pour marquer le contenu d'une page web, de manière à ce qu'il soit clair pour les utilisateurs et pour les moteurs de recherche.
+
+C'est donc dans cette idée que nous avons mis un point d'honneur sur l'utilisation correcte de nos balises. Nous avons fait également en sorte d'avoir le moins possible de balise telle que `<div>` ou `<span>` qui n'apporte pas de réel intérêt sur la sémantique et rende la lecture plus complexe pour les lecteurs de page Web. 
+
+En d'autres termes c'est donc privilégier : 
+- Les balises HTML5 pour le placement du contenu (`<header>`, `<footer>`, `<nav>`, `<aside>`, `<section>`, `<article>`)
+- La bonne utilisation des balises de titre _(une balise `<h1>` par page, etc.)_
+
+Cette bonne utilisation de la sémantique va donc permettre une meilleure adaptabilité et accessibilité ainsi qu'un meilleur rendu des lecteurs de page Web. 
+
+## Contraste et survol
+
+Nous avons ajouté divers effets dits de "hover" pour l'ensemble de nos boutons ou menus. Ces ajouts permettent ainsi de renforcer la lecture et l'expérience utilisateur. Ainsi, lorsqu'un utilisateur survole un élément tel qu'un bouton ou un lien, un changement de couleur, de forme ou de taille peut aider à attirer l'attention et à clarifier la fonction de l'élément.
+
+Cependant, nous sommes restés dans des choses sobres et non extravagantes qui risquent à l'inverse de créer un trouble de lecture et d'expérience utilisateur sur notre application.
+
+De plus, nous avons également prêté attention à garder un certain degré de contraste sur les textes et éléments de l'application. Là encore, les couleurs contrastées facilitent la lecture et aident les utilisateurs à distinguer les différents éléments de la page.
+
 # 🔧・Architecture global des pages
 
 ```mermaid
