@@ -1,3 +1,10 @@
+## 🧑‍💻 Team
+- Wassim Mesfioui ([On1zuma](https://github.com/On1zuma))
+- Angèle Derrives ([angele-DERRIVES](https://github.com/angele-DERRIVES))
+- Florian Grosjean ([Florian70](https://github.com/Florian70))
+- Anthony Torre ([ajstorre](https://github.com/ajstorre))
+
+
 ## 🦕 Configuration de l'environnement de développement
 
 ### 🦎 Installation de Composer
