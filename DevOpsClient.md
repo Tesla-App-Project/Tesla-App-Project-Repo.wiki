@@ -27,3 +27,4 @@ Les fonctions permettant de déclencher les actions sont dans des fichiers nomm�
 ## Equipe
 
 Pseudo github : Slynax - Prénom nom :  Rémy Louron
+Pseudo guthub: AlecHggs - Prénom nom : Alec Higgins
