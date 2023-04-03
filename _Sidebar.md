@@ -17,7 +17,7 @@
 [branch_dev]: https://github.com/Tesla-App-Project/Tesla-App-Project-Repo/tree/develop
 [branch_api]: https://github.com/Tesla-App-Project/Tesla-App-Project-Repo/wiki/API
 [branch_pwa]: https://github.com/Tesla-App-Project/Tesla-App-Project-Repo/wiki/PWA
-[branch_ergo]: https://github.com/Tesla-App-Project/Tesla-App-Project-Repo/tree/feature/Ergonomics
+[branch_ergo]: https://github.com/Tesla-App-Project/Tesla-App-Project-Repo/wiki/Ergonomie
 [branch_serv]: https://github.com/Tesla-App-Project/Tesla-App-Project-Repo/wiki/DevOpsServer
 [branch_user]: https://github.com/Tesla-App-Project/Tesla-App-Project-Repo/wiki/DevOpsClient
 [branch_mvc]: https://github.com/Tesla-App-Project/Tesla-App-Project-Repo/wiki/Framework
